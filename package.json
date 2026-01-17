@@ -23,7 +23,7 @@
   "license": "MIT",
   "dependencies": {
     "@types/pg": "^8.15.5",
-    "bcrypt": "^5.1.1",
+    "bcrypt": "^6.0.0",
     "cors": "^2.8.5",
     "dotenv": "^16.3.1",
     "express": "^4.21.2",
